@@ -15,7 +15,7 @@ jobs:
           java-version: '21'
 
       - name: Extract source
-        run: unzip -o AlsoSpecialWeapons-source.zip
+        run: unzip AlsoSpecialWeapons-source-FreeCast-NewModels.zip
 
       - name: Compile
         run: cd AlsoSpecialWeapons && mvn -B package
